@@ -1,0 +1,1 @@
+word_list = ['python', 'apple', 'tiger', 'school', 'laptop']
